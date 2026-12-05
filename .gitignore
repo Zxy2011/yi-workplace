@@ -1,0 +1,85 @@
+# Secrets and credentials — never commit
+.env
+.env.*
+!.env.example
+!.env*.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+*.kdbx
+credentials.json
+token.json
+secrets/
+**/secrets/
+.auth/
+*.secret
+
+# Patient / clinical / personal data
+phi/
+PHI/
+patient-data/
+patients/
+**/phi/
+**/*patient*
+!**/*patient*.md
+# The exception above is only for policy docs like data/README.md.
+# Never store identifiable records under any name.
+
+# Local research dumps and large binary data
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.sqlite
+*.db
+*.duckdb
+*.tif
+*.fastq
+*.fasta
+*.bam
+*.vcf
+*.mzML
+data/raw/
+data/private/
+**/data/raw/
+**/data/private/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Keep small, intentional examples if they are clearly synthetic
+!**/examples/**/*.csv
+!**/fixtures/**/*.csv
+
+# Python / notebooks / OS
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.envrc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Build / cache
+dist/
+build/
+.cache/
+.next/
+coverage/
+target/
+node_modules/
+
+# Broker / exchange / shop local caches
+*.log
+logs/
+.backtest-cache/
